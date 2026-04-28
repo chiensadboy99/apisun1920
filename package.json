@@ -1,0 +1,26 @@
+{
+  "name": "sun-win-api",
+  "version": "1.0.0",
+  "description": "API server kết nối WebSocket Sun.Win và cung cấp dữ liệu xúc xắc",
+  "main": "sun.js",
+  "scripts": {
+    "start": "node sun.js",
+    "dev": "nodemon sun.js"
+  },
+  "keywords": [
+    "sun.win",
+    "websocket",
+    "taixiu",
+    "api"
+  ],
+  "author": "@NguyenTung1920",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
